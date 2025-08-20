@@ -1,0 +1,11 @@
+.category-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(17, 219, 10, 0.1);
+  background-color: bisque;
+}

@@ -1,0 +1,17 @@
+.cards {
+  margin-left: 100px;  
+      
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px solid rgb(190, 238, 118);
+
+}
+
+.cards:hover {
+  transform: translateY(-20px);
+  box-shadow: 0 6px 15px rgba(17, 219, 10, 0.1);
+ border: 2px solid white;
+}
+
+

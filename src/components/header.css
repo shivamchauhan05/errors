@@ -1,0 +1,23 @@
+.nav-link {
+  position: relative;
+  color: #333 !important;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #0d6efd;
+  transition: 0.3s ease;
+  
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
